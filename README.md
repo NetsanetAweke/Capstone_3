@@ -5,13 +5,13 @@
 ## Project Overview
 
 
-This project analyzes retail sales for EmporiUm, a virtual student bookstore, in the Northeast region from january 202 to December 2025.
+This project analyzes retail sales for EmporiUm, a virtual student bookstore, in the Northeast region from january 2022 to December 2025.
 The analysis covers online and in - store sales across Maryland, Massachusetts, New Jersey, and Maine.
 The goal is to identify sales trends, evaluate product and state performance, and provide recommendations to support business decisions.
 
 ## Video Presentation 
 
-Watch my Power BI demonstration[]
+[Watch my Power BI demonstration](https://yearuptemp-my.sharepoint.com/:v:/g/personal/naweke_my_yearupunited_org/IQAtK7_42vG6TJ39m7o_DMUvAQXd6XB1ObZqVztGOKkPmq0?e=ClCNEU)
 
 ## Presentation 
 
