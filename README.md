@@ -10,28 +10,38 @@ The analysis covers online and in - store sales across Maryland, Massachusetts, 
 The goal is to identify sales trends, evaluate product and state performance, and provide recommendations to support business decisions.
 
 ## Video Presentation 
+
 Watch my Power BI demonstration[]
 
 ## Presentation 
-View my powerpiont presentation slides [[text](Aweke_Netsanet_Capstone3.pptx)]
+
+[View my PowerPoint presentation slides](Aweke_Netsanet_Capstone3.pptx)
 
 ## Report Pages
 
+[View my Power BI dashboard (PDF)](Aweke_Netsanet_capstone3_Report.pdf)
+
+[Download my interactive Power BI report](Aweke_Netsanet_capstone3.pbix)
+
 ### 1. Sales Overview
+
 - Card showing total sales.
 - Line chart showing monthly sales trends.
 - Bar chart showing sales by product category.
+
 ### 2. Sales & Book Analysis
+
 - Donut chart showing sales by state.
 - Table showing the top 10 general books, their authors, and sales revenue.
-selecting a state in the donut chart automatically updates the book table to display the top 10 books for that state.
+Selecting a state in the donut chart automatically updates the book table to display the top 10 books for that state.
 
 ## Key findings
+
 - **Total Sales:** Northeast sales reached $33 million over four years.
 - **Sales Growth:** Sales remained relativedly stable from 2023 to 2024, then increased by approximately 71% in 2025.
 - **Peak Month:** October 2025 recorded the highest monthly sales, at $1.49 million.
 - **Product Categories:** Technology & Accessories led with $22.39 million, representing 68% of total sales.
-- **State Performance:** Maryland generated the highest sales at $12.89 ,million, followed by Massachusetts at $9.92 million.
+- **State Performance:** Maryland generated the highest sales at $12.89 million. followed by Massachusetts at $9.92 million.
 - **Top-Selling Books:** Among books with matched authors, *Harry Potter and the Sorecerer's stone* by J.K. Rowling ranked first with $16,426.56 in sales.
 
 ## Data Preparation and Modeling
