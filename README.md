@@ -11,7 +11,7 @@ The goal is to identify sales trends, evaluate product and state performance, an
 
 ## Video Presentation 
 
-[Watch my Power BI demonstration](https://yearuptemp-my.sharepoint.com/:v:/g/personal/naweke_my_yearupunited_org/IQAtK7_42vG6TJ39m7o_DMUvAQXd6XB1ObZqVztGOKkPmq0?e=ClCNEU)
+[Watch my Power BI demonstration](https://yearuptemp-my.sharepoint.com/:v:/g/personal/naweke_my_yearupunited_org/IQAtK7_42vG6TJ39m7o_DMUvAXtpyA8j97S6PXR3pqu81E0?e=H9Yn4R)
 
 ## Presentation 
 
